@@ -3,7 +3,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
-from mcp.server.fastmcp import FastMCP
+from fastmcp import FastMCP
 
 # Anchor all operations to WORKSPACE_ROOT (defaults to current working directory)
 WORKSPACE_ROOT = Path(os.environ.get("WORKSPACE_ROOT", os.getcwd())).resolve()
