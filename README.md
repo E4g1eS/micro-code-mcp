@@ -1,2 +1,3 @@
-# micro-code-mcp
+# Micro Code MCP
+
 Micro Code AI MCP
